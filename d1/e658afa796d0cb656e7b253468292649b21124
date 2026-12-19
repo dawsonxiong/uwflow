@@ -1,0 +1,42 @@
+frontend/docs/search.md
+  s_21db7ac6b1769e::t_191799ea45fb09 27-30
+frontend/src/pages/explorePage/SearchFilter.tsx
+  s_21db7ac6b1769e::t_6843631aa7f2dd 84-87,107-108,114,117,127
+  s_21db7ac6b1769e::t_52e6c38105339f 88-91
+  s_21db7ac6b1769e::t_040bf5716eefe6 9,46,55,65,106,109-113,115-116,118-126,128-134,136
+  s_21db7ac6b1769e::t_562026d67b69a4 92
+frontend/src/components/input/DropdownList.tsx
+  s_21db7ac6b1769e::t_040bf5716eefe6 132
+frontend/src/pages/explorePage/courseCodes.ts
+  s_21db7ac6b1769e::t_5e0d68985917ee 1-2,5-13,15-17
+  s_21db7ac6b1769e::t_6843631aa7f2dd 3-4,14,18-19
+frontend/src/types/Common.tsx
+  s_21db7ac6b1769e::t_5e0d68985917ee 23
+frontend/src/pages/explorePage/SearchResults.tsx
+  s_21db7ac6b1769e::t_52e6c38105339f 196-197
+  s_21db7ac6b1769e::t_5e0d68985917ee 144,193-195,238-239
+  s_21db7ac6b1769e::t_6843631aa7f2dd 23,237
+frontend/src/pages/explorePage/ExplorePage.test.tsx
+  s_21db7ac6b1769e::t_057632cf0dae77 1-30,35-59,67-71
+  s_21db7ac6b1769e::t_5c668c724450a8 31-34,60-66
+frontend/src/pages/explorePage/ExplorePage.tsx
+  s_21db7ac6b1769e::t_6843631aa7f2dd 32,83-86,147-148
+  s_21db7ac6b1769e::t_ce854fbd3c47af 130,144-146,198-208
+  s_21db7ac6b1769e::t_5e0d68985917ee 11,42,63,82,88,95-99,141-143,149-150,213,243
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "d1e658afa796d0cb656e7b253468292649b21124",
+  "prompts": {},
+  "sessions": {
+    "s_21db7ac6b1769e": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a28ce0-6c8b-7e51-9e2c-388423df2671",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Dawson <dawsonxiong@gmail.com>"
+    }
+  }
+}
